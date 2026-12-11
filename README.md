@@ -17,8 +17,8 @@ your monitors to the other computer's input over **DDC/CI**. When the device com
 - Windows 10 or 11
 - Monitors with **DDC/CI enabled** in their on-screen menu (on many monitors it is off by default)
 - A USB switch that moves your keyboard and mouse between computers
-- For switching in **both directions**, run the app on **both** computers. Each one only switches the monitors
-  away from itself when the USB device leaves, and back to itself when the device returns.
+- The app only needs to run on **one** computer. It switches the monitors to the other computer when the
+  USB device leaves, and back to itself when the device returns. The other computer needs nothing installed.
 
 ## Getting started
 
@@ -59,8 +59,9 @@ Some monitors use non-standard values. `ddc-check.ps1` shows what yours reports.
 ## Limitations
 
 - Monitors connected through some docks, KVMs or adapters do not pass DDC/CI.
-- Some monitors stop answering DDC/CI while they show another input, so switching *back* has to be done
-  by the app on the other computer. This is why it should run on both.
+- Some monitors stop answering DDC/CI while they show another input, so the app cannot switch them *back*.
+  With such a monitor, also run the app on the other computer (if it is a Windows PC), so each computer
+  can switch the monitors to itself.
 
 ## Acknowledgements
 
