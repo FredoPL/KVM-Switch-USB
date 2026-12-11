@@ -16,7 +16,7 @@ your monitors to the other computer's input over **DDC/CI**. When the device com
 
 - Windows 10 or 11
 - Monitors with **DDC/CI enabled** in their on-screen menu (on many monitors it is off by default)
-- A USB switch that moves your keyboard and mouse between computers
+- A USB switch that moves your keyboard and mouse between computers (tested with the UGREEN CM662)
 - The app only needs to run on **one** computer. It switches the monitors to the other computer when the
   USB device leaves, and back to itself when the device returns. The other computer needs nothing installed.
 
