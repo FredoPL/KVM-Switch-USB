@@ -1,0 +1,8 @@
+{
+  "usbDevice": "VVVV:PPPP",
+  "pollMs": 500,
+  "monitors": [
+    { "connect": 15, "disconnect": 17 },
+    { "connect": 15, "disconnect": 17 }
+  ]
+}

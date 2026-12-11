@@ -1,0 +1,18 @@
+# Build output (publish the .exe as a GitHub Release instead)
+*.exe
+*.pdb
+
+# Logs
+*.log
+*.log.old
+
+# Personal configs for kvm-watch.ps1 (see kvm-config.example.json)
+kvm-config.json
+kvm-config-*.json
+!kvm-config.example.json
+
+# Editor / OS
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
